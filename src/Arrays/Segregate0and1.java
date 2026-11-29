@@ -14,7 +14,7 @@ public class Segregate0and1 {
         for (int i = 0; i < n; i++) {
             arr[i] = sc.nextInt();
         }
-
+        int NumberISZero = 0;
 
     }
 }
