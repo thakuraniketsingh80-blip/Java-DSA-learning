@@ -32,5 +32,6 @@ public class Segregate0and1 {
         for (int ele : arr) {
             System.out.print(ele + " ");
         }
+        sc.close();
     }
 }
