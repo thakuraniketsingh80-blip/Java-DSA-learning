@@ -35,3 +35,4 @@ public class Segregate0and1 {
         sc.close();
     }
 }
+
