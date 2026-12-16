@@ -7,10 +7,9 @@ public class AddingOne {
         Vector<Integer> arr = new Vector<>();
 
         arr.add(1);
+        arr.add(8);
         arr.add(9);
-        arr.add(7);
-        arr.add(2);
-        arr.add(9);
+        arr.add(6);
         int carry = 0;
         System.out.println(arr);
 
