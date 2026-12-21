@@ -10,19 +10,13 @@ public class AddingOne {
         arr.add(8);
         arr.add(9);
         arr.add(6);
-        int carry = 0;
         System.out.println(arr);
 
-        for (int i = arr.size() - 1; i >= 0; i--) {
-            if (arr.get(i) == 9) {
-                arr.set(i, 0);
-                carry = 1;
-            }
-            else {
-                arr.set(i,arr.get(i) + carry);
-                carry = 0;
-            }
+      int n = arr.size();
+      int carry = 1;
+        for (int i = n-1; i < 0; i--) {
+
         }
-            System.out.println(arr);
+
     }
 }
