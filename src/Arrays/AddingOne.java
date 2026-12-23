@@ -14,9 +14,10 @@ public class AddingOne {
 
       int n = arr.size();
       int carry = 1;
-        for (int i = n-1; i < 0; i--) {
-
-        }
-
+    for (int i = n-1; i >= 0; i--) {
+        int sum = arr.get(i) + carry;
+        arr.set(i, sum % 10);
+        carry = sum / 10;
+    }
     }
 }
